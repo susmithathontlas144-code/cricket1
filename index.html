@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Cricket Game</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Interactive Cricket Game</h1>
+        </header>
+
+        <!-- Scoreboard -->
+        <section id="scoreboard">
+            <div class="team1">
+                <h2>Team 1</h2>
+                <p>Score: <span id="team1-score">0</span></p>
+            </div>
+            <div class="team2">
+                <h2>Team 2</h2>
+                <p>Score: <span id="team2-score">0</span></p>
+            </div>
+        </section>
+
+        <!-- Player Stats -->
+        <section id="player-stats">
+            <h2>Player Statistics</h2>
+            <div id="player-list"></div>
+        </section>
+
+        <!-- Game Commentary -->
+        <section id="commentary">
+            <h2>Commentary</h2>
+            <p id="commentary-text">Game starts now!</p>
+        </section>
+
+        <!-- Game Controls -->
+        <section id="game-controls">
+            <button id="bat-button">Bat</button>
+            <button id="bowl-button">Bowl</button>
+        </section>
+
+        <!-- Score Details -->
+        <section id="score-details">
+            <p>Runs: <span id="runs">0</span></p>
+            <p>Wickets: <span id="wickets">0</span></p>
+            <p>Overs: <span id="overs">0</span></p>
+        </section>
+    </div>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>

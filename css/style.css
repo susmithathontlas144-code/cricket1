@@ -1,0 +1,84 @@
+/* Reset */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+/* Container */
+.container {
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Scoreboard */
+#scoreboard {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+#scoreboard .team1, #scoreboard .team2 {
+    text-align: center;
+}
+
+/* Player stats & commentary */
+#player-stats, #commentary {
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* Game controls */
+#game-controls {
+    text-align: center;
+    padding-top: 20px;
+}
+
+#game-controls button {
+    padding: 10px 20px;
+    margin: 0 10px;
+    border: none;
+    background-color: #5cb85c;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#game-controls button:hover {
+    background-color: #4cae4c;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+        margin: 10px auto;
+        padding: 10px;
+    }
+
+    #scoreboard {
+        flex-direction: column;
+    }
+
+    #scoreboard .team1, #scoreboard .team2 {
+        margin-bottom: 10px;
+    }
+
+    #game-controls button {
+        width: 100%;
+        margin: 5px 0;
+    }
+}
